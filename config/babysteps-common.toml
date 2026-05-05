@@ -1,0 +1,14 @@
+
+[mechanics]
+	#Whether to enable the aging of dolphins. This is required for baby dolphins to exist.
+	enableBabyDolphin = true
+	#Whether to enable the mixin changes on adult rabbits, which adds the new animation and changes the hopping height.
+	enableAdultRabbitChanges = true
+	#Whether to enable the mixin changes on baby rabbits, which adds the new animation and changes the hopping height.
+	enableBabyRabbitChanges = true
+	#Whether to enable the aging of squids. This is required for baby squids to exist.
+	enableBabySquid = true
+	#Whether to enable age locking in the game through golden dandelions. The item stays in the game.
+	#Warning: Disabling this will make all babies resume aging!
+	enableGoldenDandelion = true
+

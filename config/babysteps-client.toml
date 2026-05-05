@@ -1,0 +1,49 @@
+
+[rendering]
+	#Whether to use the new baby model for axolotls.
+	enableBabyAxolotl = true
+	#Whether to use the new baby model for bees.
+	enableBabyBee = true
+	#Whether to use the new baby model for camels.
+	enableBabyCamel = true
+	#Whether to use the new baby model for cats.
+	enableBabyCat = true
+	#Whether to use the new baby model for chickens.
+	enableBabyChicken = true
+	#Whether to use the new baby model for cows.
+	enableBabyCow = true
+	#Whether to use the new baby model for donkeys.
+	enableBabyDonkey = true
+	#Whether to use the new baby model for foxes.
+	enableBabyFox = true
+	#Whether to use the new baby model for goats.
+	enableBabyGoat = true
+	#Whether to use the new baby model for horses.
+	enableBabyHorse = true
+	#Whether to use the new baby model for llamas.
+	enableBabyLlama = true
+	#Whether to use the new baby model for mules.
+	enableBabyMule = true
+	#Whether to use the new baby model for ocelots.
+	enableBabyOcelot = true
+	#Whether to use the new baby model for pigs.
+	enableBabyPig = true
+	#Whether to use the new baby model for polar bears.
+	enableBabyPolarBear = true
+	#Whether to use the new model for adult rabbits.
+	#Warning: It will look weird if the respective server side config is disabled!
+	enableAdultRabbitModel = true
+	#Whether to use the new baby model for rabbits.
+	#Warning: It will look weird if the respective server side config is disabled!
+	enableBabyRabbitModel = true
+	#Whether to use the new baby model for sheep.
+	enableBabySheep = true
+	#Whether to use the new baby model for skeleton horses.
+	enableBabySkeletonHorse = true
+	#Whether to use the new baby model for turtles.
+	enableBabyTurtle = true
+	#Whether to use the new baby model for wolves.
+	enableBabyWolf = true
+	#Whether to use the new baby model for zombie horses.
+	enableBabyZombieHorse = true
+
